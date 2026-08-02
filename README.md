@@ -43,15 +43,18 @@ cd LinguaLearn
 4. Run the app: npx expo start
 5. Scan the QR code with Expo Go on your phone
 
-Project Structure
-LinguaLearn
-src/
----- screens/
----- navigation/
----- services/
--------- firebase.js
-------------api/
-----------------gemini.js # Groq AI service
-assets/
-App.js
+## Project Structure
+
+```
+LinguaLearn/
+├── src/
+│   ├── screens/
+│   ├── navigation/
+│   └── services/
+│       ├── firebase.js
+│       └── api/
+│           └── gemini.js   # Groq AI service
+├── assets/
+└── App.js
+```
 
